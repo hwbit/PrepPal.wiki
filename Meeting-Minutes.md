@@ -1,0 +1,35 @@
+## January 18, 2024
+**Location:** EITC-E2 165
+
+**Time:** 12:45 PM
+
+**Length:** 15 min
+
+**Attendees:** Kenny, Izan, Henry, Ryan, Frieda
+
+### Agenda
+* Project Topic
+* Frameworks
+* Meeting date with TA
+* Consistent group meeting day
+
+### Project idea
+* Decided on recipe/meal planning application
+
+### Consistent meeting day
+* Meeting once a week in person, spontaneous meetings online
+* Decided to meet after Tuesday/Thursday class, find a room somewhere
+
+### Frameworks and languages
+* React.js
+* Typescript
+* Decide on database along with cloud resource we choose, later (Firebase, Azure, AWS)
+* Node.js
+
+### TA meeting
+* A time slot after SE2 class time
+* Need to check for TA availability
+
+### Action items
+* Decide on features more in depth (focus on meal planning?)
+* Email TA
