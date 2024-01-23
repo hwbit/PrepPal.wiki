@@ -1,3 +1,21 @@
+## January 23, 2024
+**Location:** EITC-E2 165
+
+**Time:** 12:45 PM
+
+**Length:** 10 min
+
+**Attendees:** Kenny, Izan, Henry, Ryan, Frieda
+
+### Agenda
+* Distributing tasks
+
+### Action items
+* Izan will work on user stories
+* Ryan and Henry will work on the design architecture
+* Frieda and Kenny will work on the project proposal
+* We will accomplish most of it for Thursday
+
 ## January 18, 2024
 **Location:** EITC-E2 165
 
