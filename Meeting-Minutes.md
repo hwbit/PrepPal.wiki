@@ -1,3 +1,17 @@
+## January 26, 2024
+**Location:** Virtual
+
+**Time:** 3:00 PM
+**Length:** 1 hour
+
+**Attendees:** Kenny, Henry, Ryan, Frieda, Bighnaraj (TA)
+
+### Agenda
+* Talking about project requirements
+
+### Action items
+* 
+
 ## January 23, 2024
 **Location:** EITC-E2 165
 
