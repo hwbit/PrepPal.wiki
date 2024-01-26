@@ -2,9 +2,10 @@
 **Location:** Virtual
 
 **Time:** 3:00 PM
+
 **Length:** 1 hour
 
-**Attendees:** Kenny, Henry, Ryan, Frieda, Bighnaraj (TA)
+**Attendees:** Kenny, Henry, Ryan, Bighnaraj (TA)
 
 ### Agenda
 * Talking about project requirements
