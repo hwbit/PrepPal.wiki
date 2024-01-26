@@ -3,15 +3,31 @@
 
 **Time:** 3:00 PM
 
-**Length:** 1 hour
+**Length:** 25 Minutes
 
 **Attendees:** Kenny, Henry, Ryan, Bighnaraj (TA)
 
 ### Agenda
-* Talking about project requirements
+* Talking about project requirements with TA
+
+### Discussion
+* Features sometimes called Epics
+* Each feature should contain 5-6 user stories
+* User stories should be completed in 24 hours (3 hours per day) or 3 days
+* User stories have sub tasks
+* Have multiple students working on the same feature at the same time.
+* TA suggestion for User form:
+  * User profile management
+  * Create stories for this
+* TA Concerns 
+  * Need to use microservices. Do not put everything into one service (one Docker image)
+  * 1 container for the database, 1 container for node server, etc.
+
 
 ### Action items
-* 
+* Prepare presentation for Tuesday
+* Move project proposal on to GitHub (Kenny)
+* Get Features/Epics, User Stories, and Tasks on to an issue tracker.
 
 ## January 23, 2024
 **Location:** EITC-E2 165
