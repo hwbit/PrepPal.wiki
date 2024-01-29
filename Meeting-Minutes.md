@@ -83,8 +83,6 @@
 * Decide on features more in depth (focus on meal planning?)
 * Email TA
 
-I don't know the format you were using, but this is what I had.
-
 ## January 16, 2024
 **Location:** Virtual
 
