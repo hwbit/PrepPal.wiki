@@ -82,3 +82,31 @@
 ### Action items
 * Decide on features more in depth (focus on meal planning?)
 * Email TA
+
+I don't know the format you were using, but this is what I had.
+
+## January 16, 2024
+**Location:** Virtual
+
+**Time:** 11:25 AM
+
+**Length:** 20 min
+
+**Attendees:** Kenny, Izan, Henry, Ryan, Frieda
+
+### Discussion
+- Discussed ideas for the project
+- started a brainstorming document for high level features and tasks for different ideas
+
+January 11, 2024
+**Location:** EITC-E2 165
+
+**Time:** 12:40 PM
+
+**Length:** 10 min
+
+**Attendees:** Kenny, Izan, Henry, Ryan, Frieda
+
+### Discussion
+- Created group
+- Created Discord server
