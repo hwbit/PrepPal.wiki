@@ -8,5 +8,5 @@ Recipe and meal planning web app for COMP 4350 project.
 | Frieda Bi | bfrieda |
 | Izan Cuetara Diez | algorizan |
 | Kenny Li | lik5 |
-| Ryan Leoppky | Rloeppky |
+| Ryan Loeppky | Rloeppky |
 | Henry Wong | hwbit |
