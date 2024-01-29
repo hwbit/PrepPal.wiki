@@ -1,3 +1,36 @@
+## January 28, 2024
+**Location:** Virtual
+
+**Time:** 8:00 PM
+
+**Length:** 2 hours 15 min
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Team Name
+* App Name
+* Finalize action items from last meeting
+* Finalize technology and tools
+* Coding Standards
+* Code review
+* File structure
+* Create and assigned issues in GitHub
+
+### Discussion
+* Decided on BTS and PrepPal
+* Use a linter to keep consistent coding standards (ESLint)
+* Always create a pull request, even for documentation
+* React with an emoji to indicate you’re reviewing a pull request
+* Branch names: with task name, hyphens as spaces.
+* Try to avoid merge conflicts
+  * Don’t hesitate to break up tasks if needed
+  * Consistently pull in new changes
+
+### Action Items
+* Research technologies
+* Confirm hand in requirements
+
 ## January 26, 2024
 **Location:** Virtual
 
