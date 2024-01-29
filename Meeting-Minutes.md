@@ -98,7 +98,7 @@ I don't know the format you were using, but this is what I had.
 - Discussed ideas for the project
 - started a brainstorming document for high level features and tasks for different ideas
 
-January 11, 2024
+## January 11, 2024
 **Location:** EITC-E2 165
 
 **Time:** 12:40 PM
