@@ -37,7 +37,8 @@ Development Team: Responsible for designing and implementing features for smooth
 * Manually Add Ingredients: As a user, I want to have the flexibility to manually add additional items to the shopping list, such as household staples or personal preferences, as well as editing the amounts of each ingredient I need to buy.
 * Sharing Shopping List: As a user, I want to be able to share my shopping list with the members of my household and allow them to make edits if necessary, or check off items that they have already purchased.
 
-7. Timely Notifications for Meal Preparation: As a user, I want to receive notifications for upcoming meals in my plan, allowing me to prepare in advance and avoid last-minute hassles. 
+7. Timely Notifications for Meal Preparation: 
+* Push Notifications: As a user, I want to receive notifications for upcoming meals in my plan, allowing me to prepare in advance and avoid last-minute hassles. 
 * Customization options for notification preferences: As a user, I want to be able to change the time and frequency, would further enhance the user experience, ensuring that I am well-prepared for each planned meal.
 
 # Tools and Technologies
