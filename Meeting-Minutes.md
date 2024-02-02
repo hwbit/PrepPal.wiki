@@ -1,3 +1,23 @@
+## February 1, 2024
+**Location:** In-class
+
+**Time:** 12:30 PM
+
+**Length:** 20 minutes
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Plan next steps
+
+### Discussion
+* Using Figma to get a mock up of the website design
+* Need to do research on the services that AWS has
+
+### Action Item
+* Henry, Frieda, Izan work on UI design in Figma
+* Kenny, Ryan research on backend and database
+
 ## January 28, 2024
 **Location:** Virtual
 
@@ -38,7 +58,7 @@
 
 **Length:** 25 Minutes
 
-**Attendees:** Kenny, Henry, Ryan, Bighnaraj (TA)
+**Attendees:** Kenny, Henry, Ryan, Izan, Bighnaraj (TA)
 
 ### Agenda
 * Talking about project requirements with TA
