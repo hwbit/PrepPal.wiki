@@ -1,3 +1,27 @@
+## February 6, 2024
+**Location:** In-class
+
+**Time:** 12:30 PM
+
+**Length:** 20 minutes
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Plan next steps
+
+### Discussion
+* Completed website design action item
+* Members will work on a front end page and get it finished by Thursday
+* After some pages done, figure out the routing and logic, followed by database
+
+### Action Items
+* Kenny - Navbar and Home page
+* Henry - User Login page
+* Ryan - User Registration page
+* Frieda - Create Recipe page
+* Izan - Recipe page
+
 ## February 1, 2024
 **Location:** In-class
 
