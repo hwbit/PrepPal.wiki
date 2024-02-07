@@ -16,11 +16,11 @@
 * After some pages done, figure out the routing and logic, followed by database
 
 ### Action Items
-* Kenny - Navbar and Home page
+* Kenny - Navbar and Create Recipe page
 * Henry - User Login page
 * Ryan - User Registration page
-* Frieda - Create Recipe page
-* Izan - Recipe page
+* Frieda - Recipe page
+* Izan - Home page
 
 ## February 1, 2024
 **Location:** In-class
