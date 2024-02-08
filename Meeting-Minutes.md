@@ -1,3 +1,21 @@
+## February 8, 2024
+**Location:** In-class
+
+**Time:** 12:20 PM
+
+**Length:** 20 minutes
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Updates on current progress
+* Next steps
+
+### Action items
+* Finish front end pages before the weekend - Frieda, Izan
+* Look at doing database operations - Henry, Kenny
+* Test the PRs to make sure they work on our machine - all
+
 ## February 6, 2024
 **Location:** In-class
 
