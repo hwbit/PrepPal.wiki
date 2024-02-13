@@ -1,3 +1,31 @@
+## February 13, 2024
+**Location:** In-class
+
+**Time:** 12:20 PM
+
+**Length:** 25 minutes
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Updates on current progress
+* Next steps
+
+### Discussion
+* Agreeing on a UI design for the front-end pages
+* Integrating the API to dynamically generate front-end pages
+* The API for the recipe and users was finished, unblocked work
+* Got a week so can slow down and focus on other classes temporarily
+
+### Action items
+* Continue previous tasks
+* Look at how to test and CI
+* Izan - wire explore page with back end
+* Frieda - continue recipe pages
+* Ryan - continue profile pages
+* Henry - look at testing
+* Kenny - code reviewing
+
 ## February 8, 2024
 **Location:** In-class
 
