@@ -24,7 +24,8 @@
 * Frieda and Kenny will work on the followers function
 * Things that still need to be done:
   * Docker and CI
-  * Private/public recipe option
+  * Private/public recipe option needs to be added
+    * Will be on collections page
   * Front end tests
     * Demo from class with recording
     * Make sure it’s displaying things properly
