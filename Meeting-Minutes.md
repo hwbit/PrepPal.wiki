@@ -1,3 +1,41 @@
+## February 18, 2024
+**Location:** Virtual
+
+**Time:** 7:00 PM
+
+**Length:** 35 minutes
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Updates on current progress
+* Next steps
+
+### Discussion
+* Frieda has been working on the recipe display page
+* Kenny has been working on the navigation bar and overall styling
+* Izan wrote a script for linting
+* Izan will work on the search, filter functions and delegate some tasks to Ryan
+  * Adding tags
+* TA meeting is after the sprint due date so don't worry about it for now
+* Looked at and cleaned sprint 2 issues
+  * Assigned all tasks appropriately
+* Ryan will work on the profile manager issues
+* Frieda and Kenny will work on the followers function
+* Things that still need to be done:
+  * Docker and CI
+  * Private/public recipe option
+  * Front end tests
+    * Demo from class with recording
+    * Make sure it’s displaying things properly
+* Provide updates in the discord so we know where everyone is
+
+### Action items
+* Everyone finish current tasks
+* Izan and Ryan: search filter functions
+* Ryan: profile manager issues
+* Frieda and Kenny: collections page and followers function
+
 ## February 13, 2024
 **Location:** In-class
 
