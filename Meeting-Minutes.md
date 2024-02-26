@@ -1,3 +1,48 @@
+## February 25, 2024
+**Location:** Virtual
+
+**Time:** 7:00 PM
+
+**Length:** 1 hour
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+* Project is due on Tuesday at midnight, so what else do we need to do?
+* Clean up our backlog
+
+### Discussion
+* Kenny and Henry working on documentation
+* Ryan and Izan has some MRs
+  * Henry is going through all of the MRs
+  * Kenny has looked through the navbar one
+* Frieda still has to figure out navigation to the recipe pages
+  * Functionality wise that's the last thing, move pulling/saving recipes to next sprint
+  * That might be able to be added to the recipe card
+* Docker and the build - should be able to run one command to build? Where/how do we host it to let the TA play around without needing to run it locally?
+  * MERN applications can be hosted on Replit? GitHub Pages? Render?
+  * Node server
+  * We don't have to worry about the MongoDB database
+* We also need testing - acceptance and integration tests?
+  * Acceptance test for the search
+  * Cypress tests are end-to-end
+  * Henry has written ~3 acceptance tests already and 10 are needed per implemented feature
+  * We have around 25 unit tests so we still need them for the new features but quantity has been met
+* Sequence diagram for each core feature
+* Code styling and formatting for our project is inconsistent but this should be fixed with ESLint
+* Private/public recipes button is on the create recipe page
+* Move/remove tags for searching?
+
+### Action items
+* Ryan will write the rest of the unit tests and make a button for public/private
+* Henry will do the sequence diagrams and code reviews
+* Kenny will finish the rest of the documentation
+* Izan will look into hosting our project
+* Frieda will finish the recipe page and routing and logic
+
+### Next meeting:
+Tomorrow at 5:00 PM
+
 ## February 18, 2024
 **Location:** Virtual
 
