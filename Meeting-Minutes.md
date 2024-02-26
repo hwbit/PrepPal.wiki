@@ -1,3 +1,29 @@
+## February 26, 2024
+**Location:** Virtual
+
+**Time:** 5:30 PM
+
+**Length:** 30 min
+
+**Attendees:** Kenny, Henry, Ryan, Izan, Frieda
+
+### Agenda
+Progress on last minute tasks
+
+### Discussion
+* Kenny: finishing up acceptance and integration test documentation
+* Izan: making sure everything is deployed and connected properly
+* Ryan: checking logic for checkbox whether it's truly checked or not since it doesn't render quickly enough
+* Frieda: write tests
+* Henry: done his tasks
+* Everyone is almost done and not stuck
+* Ideally everything is done tonight so we can clean it up
+* We should help Izan since he has the hardest task
+* Clean up sprint 2 backlog
+
+### Action items
+* Finish tasks and wrap up the project
+
 ## February 25, 2024
 **Location:** Virtual
 
