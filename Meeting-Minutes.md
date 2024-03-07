@@ -1,3 +1,27 @@
+## March 7, 2024
+**Location:** EITC-E2 165
+
+**Time:** 12:30 PM
+
+**Attendees:** Henry, Ryan, Izan, Frieda, Kenny
+
+### Agenda
+Tasks for sprint 3 and current progress
+
+### Discussion
+* Consider moving to Azure instead of AWS
+* Task prioritization
+  * Focus on 4 main epics
+
+### Action items
+* Izan working on deploy
+* Kenny will work on acceptance tests
+* Frieda working on followers
+  * Look into editing and deleting recipes if done
+* Henry working on user uploaded images
+  * Also looking into Azure
+* Ryan working on calendar for meal planner
+
 ## March 3, 2024
 **Location:** Virtual
 
