@@ -1,3 +1,15 @@
+## March 3, 2024
+**Location:** Virtual
+
+**Time:** 7:00 PM
+
+**Length:** 26 min
+
+**Attendees:** Henry, Ryan, Izan, Frieda, Bighnaraj
+
+### Agenda
+Demo of our sprint 2 project release
+
 ## February 26, 2024
 **Location:** Virtual
 
