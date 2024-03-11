@@ -1,3 +1,28 @@
+## March 10, 2024
+**Location:** Virtual
+
+**Time:** 7:00 PM
+
+**Length:** 20 min
+
+**Attendees:** Henry, Ryan, Izan, Frieda
+
+### Agenda
+Current progress
+
+### Discussion
+* Henry working on CD and got the front end but not the back end
+  * Look at club hub's to see how they're doing it
+  *Got the profile pictures but needs package updates and don't want to push this close to the deadline
+* Ryan pretty close to done
+* Frieda also pretty close to done
+* Izan search filter made a clear button and filters and implementing logic
+* Need 5 core features for sprint 3 deadline so juggle things around?
+
+### Action items
+* Finish tasks
+* Meet again Monday
+
 ## March 7, 2024
 **Location:** EITC-E2 165
 
