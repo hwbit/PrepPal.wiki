@@ -1,3 +1,33 @@
+## March 11, 2024
+**Location:** Virtual
+
+**Time:** 7:10 PM
+
+**Length:** 20 min
+
+**Attendees:** Henry, Ryan, Izan, Kenny
+
+### Agenda
+* Current progress
+* Issues clean up
+
+### Discussion
+* Ryan is very close to finishing core calendar feature.
+  * Troubleshooting some API and DB related issues. Kenny and Henry will help troubleshoot issues.
+* Kenny is writing tests.
+  * Most integration tests done. 
+  * Will write Cypress tests tonight.
+* Izan finished with the core search feature. Now working on enhancements.
+* Henry finished the CD portion and got the docker container uploaded to DockerHub.
+  * Host site on Azure.
+  * Finished updating architecture
+  * Doing code reviews
+
+### Action items
+* Finish core features
+* Prepare release
+
+
 ## March 10, 2024
 **Location:** Virtual
 
@@ -12,8 +42,7 @@ Current progress
 
 ### Discussion
 * Henry working on CD and got the front end but not the back end
-  * Look at club hub's to see how they're doing it
-  *Got the profile pictures but needs package updates and don't want to push this close to the deadline
+  * Got the profile pictures but needs package updates and don't want to push this close to the deadline
 * Ryan pretty close to done
 * Frieda also pretty close to done
 * Izan search filter made a clear button and filters and implementing logic
