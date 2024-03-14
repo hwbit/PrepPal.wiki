@@ -1,3 +1,34 @@
+## March 24, 2024
+**Location:** EITC-E2 165
+
+**Time:** 12:45 PM
+
+**Length:** 15 mins
+
+**Attendees:** Henry, Ryan, Izan, Kenny, Frieda
+
+### Agenda
+* Next steps
+
+### Discussion
+* Load testing (JUnit)
+* Look into getting security into CI/CD pipeline
+  * GitHub might already have something for that
+* Feature refinement
+
+### Action Items
+* Henry and Ryan look into security
+  * Password and the way we query doesn't use a token - definitely in profile
+* Frieda and Kenny on load testing
+  * Look into test coverage
+  * Consider test coverage on presentation
+* Izan will focus on refinements
+  * Styling and some QoL
+  * Henry has some refines to push
+  * Finish what we have first
+* If free, look into preparing presentation
+
+
 ## March 11, 2024
 **Location:** Virtual
 
