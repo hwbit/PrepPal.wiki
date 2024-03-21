@@ -1,4 +1,4 @@
-## March 24, 2024
+## March 14, 2024
 **Location:** EITC-E2 165
 
 **Time:** 12:45 PM
