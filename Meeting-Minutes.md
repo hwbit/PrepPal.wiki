@@ -1,3 +1,15 @@
+## March 16, 2024
+**Location:** Virtual
+
+**Time:** 7:00 PM
+
+**Length:** 20 min
+
+**Attendees:** Henry, Ryan, Izan, Frieda, Kenny, Bighnaraj
+
+### Agenda
+Demo of our sprint 3 project release
+
 ## March 14, 2024
 **Location:** EITC-E2 165
 
