@@ -1,3 +1,21 @@
+## March 26, 2024
+**Location:** Virtual
+
+**Time:** 9:00 PM
+
+**Length:** 55 min
+
+**Attendees:** Henry, Ryan, Izan, Frieda, Kenny
+
+### Agenda
+* Presentation Topics
+* Distribute sections to each person
+
+### Action Items
+* Finish off any outstanding enhancements to the application
+* Members complete and/or refine their section before next meeting
+  * Internal deadline: March 27, 2024 at 7PM
+
 ## March 16, 2024
 **Location:** Virtual
 
