@@ -18,8 +18,17 @@ If you don't have an account, you will have to create one.
 <img width="1440" alt="preppal sign up page" src="https://github.com/hwbit/PrepPal/assets/98629526/3b0b3c57-885d-4f54-87b7-7f23d67788fb">
 
 ## Edit your profile
+1. When logged in, navigate to your profile by clicking the Profile button at the very right of the navigation bar.
+<img width="1440" alt="preppal home page logged in" src="https://github.com/hwbit/PrepPal/assets/98629526/763f3d66-8be2-4627-8e9d-50686d783fb7">
+
+2. On your profile, click on the brown Edit button.
+<img width="1440" alt="preppal your profile" src="https://github.com/hwbit/PrepPal/assets/98629526/5546717c-40b6-49fd-a7cb-c4f0e1c92e3c">
+
+3. In the edit profile page, edit the information you wish to change. In order to submit your changes, input your old password and click the Submit updates button.
+<img width="1440" alt="preppal edit profile" src="https://github.com/hwbit/PrepPal/assets/98629526/50e07a04-263b-4265-9786-8e5f404440c9">
 
 ## Follow another user
+
 
 ## View all recipes of another user
 
@@ -36,7 +45,7 @@ If you don't have an account, you will have to create one.
 ## View your favorited and created recipes
 
 # Search
-Search for a recipe by title/author/prep time/ingredients
+## Search for a recipe by title/author/prep time/ingredients
 
 # Calendar/Meal Planner
 ## Save a recipe on the calendar
